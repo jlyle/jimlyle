@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jim Lyle</title>
+<meta name="description" content="Jim Lyle: Navy veteran, Linux engineer, game maker and bank fisherman. Trips, projects, homelab, collections and writing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap">
+<style>
+/* 1970s space paperback: petrol sky, coral dusk, butter type. One planet, one colour per page. */
+:root{color-scheme:dark;--sky:#06363d;--deep:#04262c;--line:#1f5a61;--butter:#ffe08a;--coral:#ff7a59;--pink:#ffb3a7;--ink:#fdf3df;--soft:#c3dbd7;--dark:#07282d}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);font:400 17px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Dela Gothic One","Arial Black",sans-serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(25px,4vw,36px)}h3{font-size:20px}p{margin:0;max-width:62ch}
+a{color:var(--butter);text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--butter);outline-offset:3px}h1:focus{outline:0}
+.w{padding-inline:max(16px,calc((100% - 1160px)/2),4vw)}
+.sec{padding-block:clamp(40px,6vw,76px)}
+[hidden]{display:none!important}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;border-radius:24px;background:var(--butter);color:var(--dark);font:700 17px/1 "Zen Kaku Gothic New",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn:active{transform:translateY(2px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:4px 22px;background:var(--deep);padding-block:6px}
+.top nav{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+.top a{flex:none;display:flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:16px;border-bottom:3px solid transparent}
+.top a:hover,.top nav a[aria-current]{border-color:var(--coral)}
+.top .me{font:400 18px/1 "Dela Gothic One","Arial Black",sans-serif;color:var(--butter)}
+@media(max-width:860px){.top{display:block;padding-bottom:0}.top nav{margin:0 -16px;padding:0 16px}}
+</style>
+<header class="top w"><a class="me" href="#home">Jim Lyle</a>
+<nav aria-label="Pages"><a href="#about">About me</a><a href="#trips">Trips</a><a href="#games">Games and apps</a><a href="#homelab">Homelab</a><a href="#collections">Collections</a><a href="#writing">Writing and music</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<style>
+.hero{position:relative;height:clamp(600px,86vh,800px);background:var(--sky);overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .t{position:relative;padding-top:clamp(24px,4vw,48px)}
+.hero h1{font-size:clamp(46px,7.4vw,84px);color:var(--butter)}
+.hero p{margin-top:10px;max-width:34ch;font-size:18px;line-height:1.5}
+.cast{position:absolute;inset:auto 0 0;padding-bottom:22px;display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.cast output{flex:1 1 260px;font-size:17px;line-height:1.45;text-wrap:pretty}
+#bob{transition:transform .7s cubic-bezier(.3,.7,.3,1)}#bob.up{transform:translateY(-62px)}
+#stars,#sea{opacity:.55}
+@media(max-width:600px){.hero>svg{left:-90px;width:calc(100% + 90px)}}
+.tw{animation:tw 5s ease-in-out infinite alternate}@keyframes tw{to{opacity:.35}}
+</style>
+<div data-page="home">
+<section class="hero">
+<svg viewBox="0 0 1200 760" preserveAspectRatio="xMidYMax slice" role="img" aria-label="An astronaut and a spaniel in a bubble helmet sit on a pier, fishing in a sea of stars beneath a giant ringed planet">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06363d"/><stop offset=".5" stop-color="#1b6a6c"/><stop offset=".78" stop-color="#ff9a76"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d5593f"/><stop offset=".22" stop-color="#16565c"/><stop offset="1" stop-color="#04262c"/></linearGradient>
+<linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9ad"/><stop offset="1" stop-color="#ff9d6e"/></linearGradient>
+<clipPath id="pc"><circle cx="560" cy="380" r="150"/></clipPath><clipPath id="hz"><rect width="1200" height="490"/></clipPath>
+</defs>
+<rect width="1200" height="490" fill="url(#g1)"/>
+<g id="stars" fill="#fdf3df"></g>
+<circle cx="985" cy="190" r="34" fill="#ffb3a7"/><path d="M985 156a34 34 0 0 1 0 68 44 44 0 0 0 0-68z" fill="#d5593f"/>
+<g clip-path="url(#hz)">
+<g transform="rotate(-14 560 380)">
+<path d="M310 380a250 52 0 0 1 500 0" fill="none" stroke="#ffb3a7" stroke-width="17"/>
+<circle cx="560" cy="380" r="150" fill="url(#g3)"/>
+<g clip-path="url(#pc)"><path d="M400 300q80 26 160 4t170 6v26q-90-18-170 0t-160-6z" fill="#ff7a59"/><path d="M400 352q90 20 170 2t160 8v14q-80-14-160 2t-170-6z" fill="#e2573f"/><path d="M400 420q90-22 170-2t160-8v40q-90 16-160 0t-170 8z" fill="#ffb3a7"/><ellipse cx="500" cy="436" rx="30" ry="10" fill="#d5593f"/><path d="M560 230a150 150 0 0 1 0 300 190 190 0 0 0 60-150 190 190 0 0 0-60-150z" fill="#8f2f3a" opacity=".45"/></g>
+<path d="M310 380a250 52 0 0 0 500 0" fill="none" stroke="#ffe08a" stroke-width="17"/><path d="M333 386a227 40 0 0 0 454 0" fill="none" stroke="#d5593f" stroke-width="4"/>
+</g>
+<path d="M0 490v-34q90-40 190-22t150 34l60 22zM1200 490v-52q-90-40-170-8t-150 38l-70 22z" fill="#7a2f3f"/>
+<path d="M150 490l12-70q20-34 46-20t34 90zM262 490q2-34 18-38t24 38z" fill="#4c2335"/>
+</g>
+<rect y="488" width="1200" height="272" fill="url(#g2)"/>
+<g fill="#ffb98f"><rect x="450" y="498" width="230" height="5" rx="2.500"/><rect x="480" y="513" width="160" height="4" rx="2"/><rect x="435" y="528" width="110" height="4" rx="2"/><rect x="520" y="546" width="90" height="3" rx="1.500"/></g>
+<g id="sea" fill="#fdf3df"></g>
+<!-- pier -->
+<g><path d="M640 566h560v22H640z" fill="#33202c"/><path d="M632 556h568v13H632z" fill="#8a4a45"/><path d="M632 556h568v4H632z" fill="#ffb3a7"/>
+<path d="M690 588h16v172h-16zM880 588h18v172h-18zM1080 588h20v172h-20z" fill="#24171f"/><path d="M690 588h4v172h-4zM880 588h4v172h-4zM1080 588h4v172h-4z" fill="#b65a4d"/></g>
+<!-- lantern -->
+<path d="M884 556v-86h34" fill="none" stroke="#24171f" stroke-width="7"/><rect x="906" y="472" width="24" height="32" rx="6" fill="#ffe08a"/><path d="M902 472h32v-6h-32zM904 504h28v5h-28z" fill="#24171f"/>
+<!-- rod and line -->
+<path d="M694 512Q560 440 470 438" fill="none" stroke="#24171f" stroke-width="5" stroke-linecap="round"/><circle cx="676" cy="509" r="7" fill="#24171f"/>
+<clipPath id="lc"><rect x="400" y="437" width="140" height="323"/></clipPath><g clip-path="url(#lc)"><g id="bob"><path d="M470 438V618" stroke="#fdf3df" stroke-width="1.800"/><path d="M460 620a10 10 0 0 1 20 0z" fill="#ff5a3c"/><path d="M460 620a10 10 0 0 0 20 0z" fill="#fff"/></g></g>
+<g fill="none" stroke="#fdf3df" stroke-width="2" opacity=".7"><ellipse cx="470" cy="628" rx="26" ry="5"/><ellipse cx="470" cy="629" rx="46" ry="9" opacity=".5"/></g>
+<!-- astronaut -->
+<g><rect x="752" y="476" width="30" height="62" rx="9" fill="#a34a40"/>
+<path d="M716 558q-6-72 22-84 30-6 34 26l2 58z" fill="#f7e3c8"/><path d="M746 474q24 0 26 26l2 58h-22q8-50-6-84z" fill="#cf9d86"/>
+<path d="M758 536h-74q-14 2-14 16l-2 48h22l4-38h64z" fill="#f7e3c8"/><path d="M758 552h-62l-2 10h64z" fill="#cf9d86"/>
+<path d="M664 596h28v16h-40q0-14 12-16z" fill="#ff7a59"/>
+<path d="M740 488q-24 4-48 20l6 14q28-10 48-14z" fill="#fff3dd" stroke="#cf9d86" stroke-width="2"/><circle cx="693" cy="514" r="10" fill="#ff7a59"/>
+<circle cx="738" cy="446" r="35" fill="#fff3dd"/><path d="M748 412a35 35 0 0 1 0 68 44 44 0 0 0 0-68z" fill="#cf9d86"/>
+<path d="M706 436q12-18 36-12 8 22-2 42-24 6-34-10-4-10 0-20z" fill="#0b4950"/><path d="M711 438q8-10 20-10-12 8-14 24-8-4-6-14z" fill="#ffb98f"/></g>
+<!-- spaniel -->
+<g><path d="M812 556q-6-38 14-46 26-2 32 24l2 22z" fill="#fff3dd"/><path d="M838 510q20 4 22 46h-16q4-28-6-46z" fill="#a34a40"/><path d="M858 552q20 2 22-16 4 22-14 20z" fill="#a34a40"/>
+<circle cx="822" cy="490" r="17" fill="#fff3dd"/><path d="M822 473q18 0 18 18l-2 24q-14-4-12-22z" fill="#a34a40"/><path d="M806 488q-12 2-12 9t14 7z" fill="#fff3dd"/><circle cx="796" cy="494" r="3.500" fill="#24171f"/><circle cx="813" cy="486" r="3" fill="#24171f"/>
+<circle cx="820" cy="492" r="33" fill="#cfeeea" opacity=".2"/><circle cx="820" cy="492" r="33" fill="none" stroke="#fdf3df" stroke-width="2.500"/><path d="M797 480q6-12 18-15" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g>
+</svg>
+<div class="t w"><h1 tabindex="-1">Jim Lyle</h1><p>Navy veteran, Linux engineer, game maker and bank fisherman, with a chart full of places left to go.</p></div>
+<div class="cast w"><button class="btn" id="castb">Cast a line</button><output id="catch" aria-live="polite">See what’s biting out there tonight.</output></div>
+</section>
+
+<style>
+.map{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:8px 34px}
+.map a{display:flex;align-items:center;gap:18px;padding:12px 0;color:var(--ink);text-decoration:none}
+.map svg{overflow:visible;flex:none;width:104px;height:104px}.map b{display:block;font:400 21px/1.2 "Dela Gothic One","Arial Black",sans-serif;color:var(--butter)}
+.map a:hover b{text-decoration:underline;text-underline-offset:5px}.map span span{color:var(--soft);line-height:1.45;display:block;margin-top:4px}
+</style>
+<section class="w sec"><h2>Pick a planet</h2><ul class="map" id="map"></ul></section>
+</div>
+
+<style>
+.ph{background:var(--c);color:var(--dark);position:relative;overflow:hidden;padding-block:clamp(44px,8vw,96px)}
+.ph>svg{overflow:visible;position:absolute;right:max(-90px,-8vw);top:50%;width:clamp(260px,40vw,480px);translate:0 -50%}
+.ph h1{font-size:clamp(38px,6vw,64px);position:relative;max-width:11ch}.ph p{position:relative;font-size:19px;line-height:1.5;margin-top:14px;max-width:min(40ch,62%)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:36px clamp(32px,6vw,80px)}
+.two p+p,.gap{margin-top:16px}.two h2+p,.lead{margin-top:16px}
+.alt{background:var(--sky)}
+.log{list-style:none;padding:0;margin:30px 0 0}.log li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 32px;padding:22px 0;border-top:2px solid var(--line)}
+.log b{font:400 22px/1.2 "Dela Gothic One","Arial Black",sans-serif;color:var(--butter)}.log p{color:var(--soft);margin-top:6px}
+@media(max-width:600px){.log li{grid-template-columns:1fr}.ph{padding-top:120px}.ph p{max-width:32ch}.ph>svg{top:0;translate:0 -36%;right:-60px}}
+</style>
+
+<div data-page="about" hidden>
+<section class="ph w"><h1 tabindex="-1">About me</h1><p>I’m Jim. Some people know me as Short-Timer.</p></section>
+<section class="w sec"><div class="two"><div><h2>The short version</h2><p>I spent eleven years in the US Navy and more than thirty in information technology, about fifteen of those at Red Hat as a Technical Account Manager. I like knowing how systems work, and the best way I’ve found to learn is to run them myself.</p><p>Along the way I turned into a mentor, mostly by accident. Passing on what I’ve learned is still one of my favorite parts of the job.</p></div>
+<div><h2>Off duty</h2><p>I fish fresh water for crappie, bluegill, sunfish and bass, from a bank or a pier. I play games, build games, collect cards and share music.</p><p>The crew at home includes a Cavalier King Charles Spaniel and a cat. The cat outranks everybody.</p></div></div></section>
+<section class="alt w sec"><h2>Mission log</h2><ol class="log">
+<li><b>1984</b><div><h3>Joined the US Navy</h3><p>Aviation Storekeeper, AK2. Parts, supply and logistics that kept aircraft flying.</p></div></li>
+<li><b>USS Midway</b><div><h3>Life aboard a carrier</h3><p>Served aboard the Midway, including Operations Desert Shield and Desert Storm. About five years of my Navy time was spent in Japan.</p></div></li>
+<li><b>1995</b><div><h3>Back to civilian life</h3><p>Left the Navy and built a career in IT: Linux, infrastructure, virtualization, storage, security and automation.</p></div></li>
+<li><b>Red Hat</b><div><h3>Technical Account Manager</h3><p>About fifteen years helping large customers run Red Hat Enterprise Linux, Satellite and Ansible. Certifications along the way include RHCSA, Security+, Linux+ and Certified Ethical Hacker.</p></div></li>
+<li><b>2027</b><div><h3>Retirement</h3><p>More fishing, more travel, more games, more writing. Still running Linux.</p></div></li></ol></section>
+</div>
+
+<div data-page="trips" hidden>
+<section class="ph w"><h1 tabindex="-1">Trips</h1><p>Where I’ve been, where I’m headed, and what I found when I got there.</p></section>
+<style>
+.route{position:relative;margin-top:26px}.route svg{width:100%;height:auto;display:block}
+.route text{font:400 21px "Dela Gothic One","Arial Black",sans-serif;fill:var(--ink)}
+@media(max-width:600px){.route text{font-size:34px}}
+</style>
+<section class="w sec"><h2>The star chart so far</h2>
+<div class="route"><svg viewBox="0 0 1000 330" role="img" aria-label="Star chart linking the Persian Gulf, Japan, Itoshima and home in Florida"><g id="rs" fill="#c3dbd7"></g>
+<path d="M130 230Q280 40 470 130T640 220Q770 300 870 110" fill="none" stroke="#ff7a59" stroke-width="4" stroke-dasharray="2 13" stroke-linecap="round"/>
+<circle cx="130" cy="230" r="24" fill="#ffb3a7"/><circle cx="470" cy="130" r="38" fill="#ff7a59"/><path d="M416 142q54 22 108-24" fill="none" stroke="#ffe08a" stroke-width="7"/><circle cx="640" cy="220" r="18" fill="#7fd0c4"/><circle cx="870" cy="110" r="28" fill="#ffe08a"/>
+<g text-anchor="middle"><text x="140" y="298">Persian Gulf</text><text x="470" y="72">Japan</text><text x="640" y="284">Itoshima</text><text x="870" y="184">Florida</text></g></svg></div>
+<ol class="log">
+<li><b>Japan</b><div><h3>Five years, courtesy of the Navy</h3><p>I was stationed here in my Navy days and it never let go. Japan is family now, and it’s the place I keep going back to.</p></div></li>
+<li><b>Persian Gulf</b><div><h3>Aboard the USS Midway</h3><p>Desert Shield and Desert Storm, seen from an aircraft carrier. Not a vacation, but it belongs on the chart.</p></div></li>
+<li><b>Itoshima</b><div><h3>The one I’m steering toward</h3><p>A stretch of coast in Fukuoka with ocean on one side and a train line close by. It’s where I’d like to spend a good part of retirement.</p></div></li></ol></section>
+<section class="alt w sec"><div class="two"><h2>The next entry is being packed for</h2><div><p>New trips get their own entry here with photos, the food worth traveling for, and any good fishing spots I’m willing to give away.</p><p>Longer stories from Japan will go in a journal called <em>Japan, Slowly</em>.</p></div></div></section>
+</div>
+
+<div data-page="games" hidden>
+<section class="ph w"><h1 tabindex="-1">Games and apps</h1><p>Things I build because I wanted them to exist.</p></section>
+<style>
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:48px 36px;margin-top:0}
+.shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;margin-bottom:16px}.shot img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid var(--line)}
+#big{border:0;padding:0;background:var(--deep);color:var(--ink);width:min(96vw,1300px);max-width:none;max-height:94vh;border-radius:8px}#big::backdrop{background:#021518e6}
+#big header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 12px 10px 18px}#big div{overflow:auto}#big img{display:block;width:100%;min-width:1000px;height:auto}.shelf p{color:var(--soft);margin-top:8px}.shelf p.l{margin-top:4px}.shelf p.l a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+</style>
+<section class="w sec"><div class="shelf" id="shelf"></div></section>
+<dialog id="big" aria-label="Screenshot"><header><b></b><button class="btn" id="bigx">Close</button></header><div tabindex="0"><img alt=""></div></dialog>
+<section class="alt w sec"><div class="two"><h2>Made under the Jumpymouse name</h2><div><p>Jumpymouse LLC is my veteran-owned company for games and apps. My code lives on GitHub.</p><p><a class="btn" href="https://jumpymouse.com">Visit Jumpymouse</a></p><p><a href="https://github.com/jlyle">github.com/jlyle</a></p></div></div></section>
+</div>
+
+<div data-page="homelab" hidden>
+<section class="ph w"><h1 tabindex="-1">Homelab</h1><p>A small starship at home that runs on Linux and curiosity.</p></section>
+<style>
+.ship{max-width:900px;margin:34px auto 0;color:var(--dark)}
+.nose{height:clamp(110px,18vw,170px);background:var(--butter);clip-path:ellipse(50% 100% at 50% 100%);display:grid;place-items:end center;padding-bottom:16px}.nose i{width:46px;height:46px;border-radius:50%;background:#0b4950;border:7px solid var(--coral)}
+.ship dl{margin:0;border:solid var(--butter);border-width:0 12px 12px}
+.ship dl div{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:4px 28px;padding:20px clamp(16px,3vw,30px);background:var(--d);border-top:12px solid var(--butter)}
+.ship dt{font:400 20px/1.2 "Dela Gothic One","Arial Black",sans-serif}.ship dd{margin:0}
+.fire{display:flex;justify-content:space-evenly}.fire i{width:15%;height:84px;background:linear-gradient(#ffe08a,#ff7a59 55%,transparent);clip-path:polygon(0 0,100% 0,72% 60%,50% 100%,28% 60%)}
+@media(max-width:600px){.ship dl div{grid-template-columns:1fr}}
+</style>
+<section class="w sec"><h2>Deck by deck</h2><div class="ship"><div class="nose"><i></i></div><dl>
+<div style="--d:#ffb3a7"><dt>Bridge</dt><dd>A Fedora KDE workstation. Everything gets steered from here: development, administration and too many browser tabs.</dd></div>
+<div style="--d:#7fd0c4"><dt>Science lab</dt><dd>AI models running on my own hardware with Ollama and Open WebUI, no cloud required.</dd></div>
+<div style="--d:#f7e3c8"><dt>Drone bay</dt><dd>Ansible playbooks that do the repetitive work, plus experiments with Fedora CoreOS and containers.</dd></div>
+<div style="--d:#ffb3a7"><dt>Mission control</dt><dd>Red Hat Satellite and Foreman for provisioning, patching and looking after a fleet of Linux systems.</dd></div>
+<div style="--d:#7fd0c4"><dt>Cargo hold</dt><dd>Synology network storage. If it matters, there’s a copy in here.</dd></div>
+<div style="--d:#ff9a76"><dt>Engine room</dt><dd>A Proxmox host running the virtual machines that everything above depends on.</dd></div>
+</dl><div class="fire"><i></i><i></i><i></i></div></div></section>
+</div>
+
+<div data-page="collections" hidden>
+<section class="ph w"><h1 tabindex="-1">Collections</h1><p>Specimens gathered over a long voyage, carefully sleeved.</p></section>
+<style>
+.spec{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px clamp(28px,6vw,80px);align-items:center}.spec svg{width:100%;max-width:300px}
+.spec p{margin-top:14px}@media(max-width:600px){.spec{grid-template-columns:1fr}.spec svg{max-width:210px}}
+</style>
+<section class="w sec spec"><svg viewBox="0 0 300 240" aria-hidden="true"><g transform="rotate(-13 100 200)"><rect x="50" y="40" width="118" height="164" rx="9" fill="#ff7a59"/><rect x="59" y="49" width="100" height="146" rx="4" fill="#8f2f3a"/></g><g transform="rotate(9 200 200)"><rect x="124" y="26" width="124" height="172" rx="9" fill="#ffe08a"/><rect x="134" y="38" width="104" height="76" fill="#0b4950"/><circle cx="186" cy="78" r="24" fill="#ffb3a7"/><path d="M146 86q40 16 80-16" fill="none" stroke="#ff7a59" stroke-width="6"/><path d="M134 128h104M134 146h80M134 164h92" stroke="#8a4a45" stroke-width="6"/></g></svg>
+<div><h2>Pokémon cards</h2><p>Master sets are the goal: every card, every variation, in order, in a binder. There are graded cards, sealed booster packs and Elite Trainer Boxes too.</p></div></section>
+<section class="alt"><div class="w sec spec"><svg viewBox="0 0 300 240" aria-hidden="true"><path d="M52 34l12-8 12 8 12-8 12 8 12-8 12 8 12-8 12 8 12-8 12 8 12-8 12 8v178l-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8-12 8-12-8z" transform="rotate(-6 130 120)" fill="#ffb3a7"/><g transform="rotate(7 180 130)"><rect x="118" y="56" width="136" height="150" rx="10" fill="#fdf3df"/><rect x="128" y="66" width="116" height="130" rx="6" fill="#ff7a59"/><path d="M156 176v-60q0-8 8-8v-14h44v14q8 0 8 8v60z" fill="#7fd0c4"/><path d="M156 128h60v32h-60z" fill="#ffe08a"/><circle cx="176" cy="142" r="5" fill="#07282d"/><circle cx="198" cy="142" r="5" fill="#07282d"/><path d="M172 153q14 8 30 0" stroke="#07282d" stroke-width="4" fill="none"/></g></svg>
+<div><h2>Wacky Packages</h2><p>Vintage Topps stickers that made fun of everything in the grocery aisle. I collect the original series, 1 through 16, along with rare variations and puzzle pieces.</p></div></div></section>
+<section class="w sec spec"><svg viewBox="0 0 300 240" aria-hidden="true"><path d="M64 38q86-34 172 0v92q0 62-86 92-86-30-86-92z" fill="#ffe08a"/><path d="M150 22q43 0 86 16v92q0 62-86 92z" fill="#ffb98f"/><path d="M134 52h32v44h40v30h-40v62h-32v-62H94V96h40z" fill="#8f2f3a"/></svg>
+<div><h2>Characters</h2><p>In Diablo II: Resurrected I run a level 95 Paladin named Taxi, along with Sorceresses and Amazons. Rune farming, Ubers and arguing with myself about gear are all part of it.</p><p>World of Warcraft, Baldur’s Gate 3, Magic: The Gathering and any pinball machine within reach fill the remaining hours.</p></div></section>
+</div>
+
+<div data-page="writing" hidden>
+<section class="ph w"><h1 tabindex="-1">Writing and music</h1><p>Signals sent out in case anybody’s listening.</p></section>
+<section class="w sec"><h2>On the desk</h2><ul class="log">
+<li><b>Book</b><div><h3>The Accidental Mentor</h3><p>What a long career taught me about helping other people with theirs. In draft.</p></div></li>
+<li><b>Story</b><div><h3>Young Tux: The Penguin Who Asked Why</h3><p>A small penguin with a lot of questions, and why asking them is a good habit.</p></div></li>
+<li><b>Journal</b><div><h3>Japan, Slowly</h3><p>Retirement, travel and getting to know Japan without hurrying.</p></div></li></ul></section>
+<style>.wave{display:flex;align-items:center;gap:1.2%;height:130px;margin-top:28px}.wave i{flex:1;background:var(--coral);border-radius:9px}.wave i:nth-child(5n){background:var(--butter)}</style>
+<section class="alt w sec"><div class="two"><div><h2>song.of.the.day++</h2><p>A long-running tradition from my Red Hat days: one song, shared with whoever wants it. Expect a few of them to turn up here.</p></div><div class="wave" id="wave" aria-hidden="true"></div></div></section>
+</div>
+
+<div data-page="contact" hidden>
+<section class="ph w"><h1 tabindex="-1">Contact</h1><p>Hailing frequencies are open. Replies may be delayed if the fish are biting.</p></section>
+<style>.mail{font:400 clamp(22px,5vw,46px)/1.2 "Dela Gothic One","Arial Black",sans-serif;overflow-wrap:anywhere;display:inline-block;margin:14px 0 20px}#cp{margin-right:14px}</style>
+<section class="w sec"><h2>Send a message</h2><a class="mail" href="mailto:jim@jumpymouse.com">jim@jumpymouse.com</a><div><button class="btn" id="cp">Copy email address</button><span id="cps" role="status"></span></div></section>
+<section class="alt w sec"><h2>Other places I turn up</h2><ul class="log"><li><b>GitHub</b><div><p style="margin:0"><a href="https://github.com/jlyle">github.com/jlyle</a>, for code and half-finished ideas.</p></div></li><li><b>Jumpymouse</b><div><p style="margin:0"><a href="https://jumpymouse.com">jumpymouse.com</a>, for games and apps.</p></div></li></ul></section>
+</div>
+</main>
+
+<style>.foot{background:var(--coral);color:var(--dark);padding-block:30px;display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between}.foot a{color:var(--dark);font-weight:700;display:inline-flex;align-items:center;min-height:44px}</style>
+<footer class="foot w"><span>© 2026 Jim Lyle. Gone fishing.</span><a href="#home">Back to the pier</a></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// Planets: page, name, line, header colour, planet colours, style
+const P=[
+['about','About me','Eleven years in the Navy, thirty-plus in IT, and one bossy cat.','#ffb3a7',['#d5593f','#8f2f3a','#ffe08a'],'bands'],
+['trips','Trips','Japan, the Persian Gulf, and what’s next on the chart.','#7fd0c4',['#0f6a70','#07424a','#fdf3df'],'ring'],
+['games','Games and apps','Dungeons, asteroids, fish and a sysadmin at the end of the world.','#ffe08a',['#ff7a59','#b8402f','#8f2f3a'],'craters'],
+['homelab','Homelab','A tour of the ship, from the bridge to the engine room.','#ff9a76',['#ffe08a','#d99a4a','#8f2f3a'],'grid'],
+['collections','Collections','Pokémon, Wacky Packages and a level 95 Paladin.','#f7e3c8',['#1f8f8a','#0b4950','#ffb3a7'],'moons'],
+['writing','Writing and music','A book, a penguin and a song a day.','#ff8f8a',['#fdf3df','#d9a58f','#d5593f'],'bands'],
+['contact','Contact','Open a channel.','#8fd6e0',['#ff9a76','#b8402f','#fdf3df'],'ring']];
+let n=0;
+const planet=([, , , ,[a,b,c],k])=>{const id='p'+n++,m={
+bands:`<path d="M0 78q50 14 100-2t100 4v18q-50-12-100 2T0 94zM0 122q50-12 100 0t100-6v26q-50 12-100 0T0 148z" fill="${c}"/>`,
+ring:`<path d="M20 70q40-20 70 0t30 40-60 20-40-60zM120 40q30-6 50 20t-20 20-30-40zM120 140q30-20 50 0t-40 30z" fill="${c}" opacity=".85"/>`,
+craters:`<g fill="${c}"><circle cx="70" cy="70" r="18"/><circle cx="116" cy="116" r="26"/><circle cx="66" cy="132" r="11"/><circle cx="126" cy="56" r="9"/></g>`,
+grid:`<g fill="none" stroke="${c}" stroke-width="6"><path d="M20 70h160M20 104h160M20 138h160M100 20v160"/><ellipse cx="100" cy="100" rx="42" ry="76"/></g>`,
+moons:`<path d="M24 116q40-34 80-10t76-18v90H24z" fill="${c}"/>`}[k];
+return `<svg viewBox="0 0 200 200" aria-hidden="true"><clipPath id="${id}"><circle cx="100" cy="100" r="72"/></clipPath>${k=='ring'?`<path d="M6 112a96 20 0 0 1 188-24" fill="none" stroke="${c}" stroke-width="8"/>`:''}<circle cx="100" cy="100" r="72" fill="${a}"/><g clip-path="url(#${id})">${m}<path d="M112 20a82 82 0 0 1 0 160 110 110 0 0 0 0-160z" fill="${b}" opacity=".6"/></g>${k=='ring'?`<path d="M6 112a96 20 0 0 0 188-24" fill="none" stroke="${c}" stroke-width="8"/>`:''}${k=='moons'?`<circle cx="178" cy="42" r="14" fill="${c}"/><circle cx="24" cy="168" r="8" fill="${a}"/>`:''}</svg>`};
+$('#map').innerHTML=P.map(p=>`<li><a href="#${p[0]}">${planet(p)}<span><b>${p[1]}</b><span>${p[2]}</span></span></a></li>`).join('');
+for(const p of P){const h=$(`[data-page=${p[0]}] .ph`);h.style.setProperty('--c',p[3]);h.insertAdjacentHTML('afterbegin',planet(p))}
+
+// Stars, same every visit
+let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+const dots=(c,w,y,h,t)=>Array.from({length:c},(_,i)=>`<circle cx="${(r()*w).toFixed()}" cy="${(y+r()*h).toFixed()}" r="${(.8+r()*1.7).toFixed(1)}"${t&&i%6==0?' class="tw"':''}/>`).join('');
+$('#stars').innerHTML=dots(110,1200,0,300,1);$('#sea').innerHTML=dots(90,1200,560,200,1);$('#rs').innerHTML=dots(60,1000,0,330);
+$('#wave').innerHTML=Array.from({length:32},(_,i)=>`<i style="height:${(18+72*Math.abs(Math.sin(i*.55)*Math.cos(i*.21))).toFixed()}%"></i>`).join('');
+
+// Games and apps: name, text, link, link text, screenshot, alt
+const G=[
+['Depths of the Hollow King','A turn-based dungeon crawl with twenty floors that rearrange themselves every time you start over. For Linux and Android.','https://github.com/jlyle/hollow-king','See the code','hollow-king','An armored fighter facing three kobolds in a torchlit corridor'],
+['Planet Tantrum','A side-scrolling space shooter for your phone, turned sideways. Three ships, homing missiles and black holes that fling you somewhere else.','https://jlyle.github.io/planet-blitz-web/','Play in your browser','planet-tantrum','Title screen with a rocket circling a ringed planet, top scores and difficulty choices'],
+['Gone Fishing','A quiet bank-fishing game for Android. Cast, wait, reel. That’s the whole idea.','','In development','gone-fishing','Three phone screens: the title, waiting for a bite, and reeling in a fish'],
+['Sysadmin at the End of the World','A story game for Linux played by typing commands. The world has ended, the servers are still up, and it’s a new story every time.','','In development','sysadmin','A terminal where the player finds and stops a runaway process'],
+['Bit by Bit','An Android weight tracker that checks in once a week, because daily numbers can be misleading. Shown with sample data.','','For Android','bit-by-bit','Three phone screens: the tile board, earning a star, and the rewards list'],
+['Perfect Roll','A gear tracker for Diablo II: Resurrected players who want to know how good that drop really is.','https://jlyle.github.io/D2r-gear/','Open the tracker','perfect-roll','Gear screen for a level 88 Sorceress with helm, amulet and weapon stats']];
+$('#shelf').innerHTML=G.map((g,i)=>`<article><button class="shot" data-i="${i}" aria-label="Enlarge ${g[0]} screenshot"><img src="img/${g[4]}.webp" width="1440" height="900" alt="${g[5]}"></button><h3>${g[0]}</h3><p>${g[1]}</p><p class="l">${g[2]?`<a href="${g[2]}">${g[3]}</a>`:g[3]}</p></article>`).join('');
+const big=$('#big');
+$('#shelf').onclick=e=>{const b=e.target.closest('.shot');if(!b)return;const g=G[b.dataset.i],m=$('#big img');m.src=`img/${g[4]}.webp`;m.alt=g[5];$('#big b').textContent=g[0];big.showModal();$('#big div').scrollLeft=0};
+$('#bigx').onclick=()=>big.close();big.onclick=e=>{if(e.target==big)big.close()};
+
+// Cast a line
+const C=['A respectable crappie. It asks to be thrown back and offers you a star map.','A 1970s Wacky Packages sticker, still in mint condition after light-years adrift. <a href="#collections">See the collection</a>','A level 95 Paladin named Taxi. He says the meter’s running. <a href="#collections">Meet him</a>','A penguin with a question. He’d like to know why. <a href="#writing">Read about Young Tux</a>','A distress call from a small, very angry planet. <a href="#games">See Planet Tantrum</a>','A postcard from Itoshima. The ocean looks good. <a href="#trips">See the chart</a>','A server that has been up for 4,012 days. Nobody touch it. <a href="#homelab">Tour the homelab</a>','A bluegill in a very small space helmet. The spaniel is impressed.','An old boot, magnetic, left foot. Space is like that.','A song nobody has heard in years, still playing. <a href="#writing">Tune in</a>'];
+let ci=Math.floor(Math.random()*C.length),t;
+$('#castb').onclick=()=>{const b=$('#bob');clearTimeout(t);b.classList.remove('up');$('#catch').textContent='Something’s nibbling…';t=setTimeout(()=>{b.classList.add('up');ci=(ci+1)%C.length;$('#catch').innerHTML=C[ci];t=setTimeout(()=>b.classList.remove('up'),1800)},900)};
+$('#cp').onclick=async()=>{let m='Copied';try{await navigator.clipboard.writeText('jim@jumpymouse.com')}catch{m='Couldn’t copy. Press and hold the address instead.'}$('#cps').textContent=m};
+
+// Pages
+const go=first=>{let h=location.hash.slice(1),el=$$('[data-page]').find(e=>e.dataset.page==h);if(!el){h='home';el=$('[data-page=home]')}
+$$('[data-page]').forEach(e=>e.hidden=e!=el);
+$$('.top nav a').forEach(a=>{if(a.hash=='#'+h){a.setAttribute('aria-current','page');const v=a.parentNode;v.scrollLeft=a.offsetLeft-v.offsetLeft-16}else a.removeAttribute('aria-current')});
+const p=P.find(p=>p[0]==h);document.title=p?p[1]+' | Jim Lyle':'Jim Lyle';
+if(first!==true){scrollTo(0,0);el.querySelector('h1').focus({preventScroll:true})}};
+addEventListener('hashchange',go);go(true);
+}
+</script>
+</body>
+</html>
